@@ -1,0 +1,58 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`answers get_status without credentials 1`] = `
+[
+  {
+    "text": "{
+  "credentials_saved": false,
+  "community": null,
+  "player": null,
+  "setup_needed": true,
+  "setup_instructions": "No credentials found. Set KICKTIPP_EMAIL and KICKTIPP_PASSWORD env vars in the MCP server config, or run \`kicktipp set-community\` in a terminal."
+}",
+    "type": "text",
+  },
+]
+`;
+
+exports[`lists every tool with its input schema 1`] = `
+{
+  "get_bets": [
+    "matchday",
+  ],
+  "get_bonus_questions": [],
+  "get_communities": [],
+  "get_leaderboard": [
+    "bonus",
+    "matchday",
+  ],
+  "get_overview": [
+    "view",
+  ],
+  "get_players": [],
+  "get_rules": [],
+  "get_schedule": [
+    "matchday",
+  ],
+  "get_status": [],
+  "get_table": [
+    "option",
+  ],
+  "get_today_matches": [],
+  "place_bets": [
+    "bets",
+    "dry_run",
+    "matchday",
+  ],
+  "place_bonus_bets": [
+    "bets",
+    "dry_run",
+  ],
+  "set_community": [
+    "name",
+  ],
+  "set_player": [
+    "name",
+  ],
+}
+`;
