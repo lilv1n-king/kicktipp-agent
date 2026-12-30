@@ -30,6 +30,8 @@ it('answers get_status without credentials', async () => {
 });
 
 it('rejects wrong input instead of running the tool', async () => {
-  const result = await client.callTool({ name: 'set_community', arguments: { name: 5 } }).catch((e) => ({ isError: true, e }));
+  // Without credentials every tool fails, so the reason matters.
+  const result = await client.callTool({ name: 'set_community', arguments: { name: 5 } });
   expect(result.isError).toBe(true);
+  expect(JSON.stringify(result.content)).toContain('Input validation error');
 });

@@ -1,0 +1,16 @@
+{
+  "befehl": "security-check",
+  "modell": "claude-opus-5-6",
+  "zeitpunkt": "2026-12-30 200941",
+  "commit": "c6408640e31741406d5367cf860dceec7c100631",
+  "behoben": 0,
+  "offen": 1,
+  "verworfen": 3,
+  "bericht": "kicktipp-agent/2026-12-30_200941_security-check.md",
+  "dateien": {
+    "review": {},
+    "security": {
+      "package.json": "sha256:15ffa74375ff9f3e076e04c407d6e491683cf5981cae3e510ba8119d19584284"
+    }
+  }
+}
